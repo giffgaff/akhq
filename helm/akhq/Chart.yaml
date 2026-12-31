@@ -2,7 +2,7 @@ apiVersion: v2
 appVersion: "0.28.0"
 description: Helm chart for AKHQ, the Kafka GUI for Apache Kafka to manage topics, topics data, consumers group, schema registry, connect and more...
 name: akhq
-version: 0.28.0
+version: 0.28.1
 keywords:
   - kafka
   - confluent
@@ -20,4 +20,7 @@ maintainers:
 dependencies:
   - name: istio-virtualservice
     version: 0.1.5
+    repository: s3://giffgaff-charts
+  - name: external-secret-resources
+    version: 0.1.0
     repository: s3://giffgaff-charts
